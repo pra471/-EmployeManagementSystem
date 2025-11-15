@@ -1,0 +1,32 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+target/
+out/
+*.class
+*.jar
+*.exe
+
+# Maven
+*.pom.xml~
+.m2/
+
+# Gradle
+.gradle/
+build/
+
+# Java
+*.log
+*.pid
+*.pid.lock
+
+# Project specific
+*.db
+data/
+backup/
